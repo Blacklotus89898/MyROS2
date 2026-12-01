@@ -22,7 +22,7 @@ const VideoFeed: React.FC = () => {
   const [error, setError] = useState<string | null>(null);
   const [deviceId, setDeviceId] = useState<number>(0);
   const videoElementRef = useRef<HTMLVideoElement | null>(null);
-  const hostIp = "127.0.0.1";
+  const hostIp = "10.121.103.165";
 
   useEffect(() => {
     return () => {
